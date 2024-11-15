@@ -241,7 +241,7 @@ Puedes contribuir al proyecto siguiendo las instrucciones de nuestra [Guía para
 
 ## 🛡️ Licencia de CarbonXpert
 
-Copyright (c) [Año] [Miguel Ángel Rodríguez]
+Copyright (c) [Año] [Miguel Ángel Rodríguez & Natalia Ramirez]
 
 CarbonXpert es un proyecto de código abierto, pero su uso está regulado bajo los siguientes términos:
 
@@ -256,7 +256,7 @@ CarbonXpert es un proyecto de código abierto, pero su uso está regulado bajo l
 
 ### **Condiciones**
 1. **Reconocimiento:**  
-   Debes atribuir claramente la autoría del proyecto a **Miguel Ángel Rodríguez** en cualquier uso del software, ya sea modificado o en su forma original.
+   Debes atribuir claramente la autoría del proyecto a **Miguel Ángel Rodríguez & Natalia Ramirez** en cualquier uso del software, ya sea modificado o en su forma original.
 
 2. **Distribución de Código Modificado:**  
    Si decides modificar el código, solo puedes distribuirlo si:
